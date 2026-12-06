@@ -1,22 +1,8 @@
-import { Html, OrbitControls, useProgress } from "@react-three/drei";
+import { Suspense } from "react";
+import { Html, OrbitControls } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 
 import Computer from "./Computer";
-
-const ContactSceneLoader = () => {
-  const { active, progress } = useProgress();
-
-  if (!active) return null;
-
-  return (
-    <Html center>
-      <div className="contact-scene-loading" role="status" aria-live="polite">
-        <span className="contact-scene-spinner" />
-        Loading 3D workspace · {Math.round(progress)}%
-      </div>
-    </Html>
-  );
-};
 
 const ContactExperience = () => {
   return (
@@ -38,7 +24,6 @@ const ContactExperience = () => {
         color="#ffd9b3"
       />
 
-      <ContactSceneLoader />
       <OrbitControls
         enableZoom={false}
         minPolarAngle={Math.PI / 5}
@@ -54,9 +39,20 @@ const ContactExperience = () => {
         <meshStandardMaterial color="#a46b2d" />
       </mesh>
 
-      <group scale={0.03} position={[0, -1.49, -2]} castShadow>
-        <Computer />
-      </group>
+      <Suspense
+        fallback={
+          <Html center>
+            <div className="contact-scene-loading" role="status" aria-live="polite">
+              <span className="contact-scene-spinner" />
+              Loading 3D workspace
+            </div>
+          </Html>
+        }
+      >
+        <group scale={0.03} position={[0, -1.49, -2]} castShadow>
+          <Computer />
+        </group>
+      </Suspense>
     </Canvas>
   );
 };
