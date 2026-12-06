@@ -59,9 +59,9 @@ const HeroVisual = () => {
           <circle cx="350" cy="242" r="160" stroke="url(#orbit-gradient)" strokeDasharray="2 9" />
           <circle cx="350" cy="242" r="108" stroke="#8CBCEB" strokeOpacity=".16" />
           <circle cx="350" cy="242" r="73" fill="url(#core-glow)" />
-          <path d="M350 242 145 105M350 242 555 204M350 242 184 397" stroke="url(#orbit-gradient)" strokeWidth="1.5" />
+          <path d="M350 242 145 90M350 242 555 90M350 242 184 397" stroke="url(#orbit-gradient)" strokeWidth="1.5" />
           <circle cx="145" cy="105" r="4" fill="#72C6FF" />
-          <circle cx="555" cy="204" r="4" fill="#A59AFF" />
+          <circle cx="555" cy="90" r="4" fill="#A59AFF" />
           <circle cx="184" cy="397" r="4" fill="#54D6B3" />
           <path d="M350 35v414M90 242h520" stroke="#A9C9E7" strokeOpacity=".055" strokeDasharray="3 8" />
         </svg>
