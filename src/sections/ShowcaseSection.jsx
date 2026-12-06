@@ -46,9 +46,9 @@ const ProjectCard = ({ project, index, compact = false }) => (
       <h3 id={`project-title-${index + 1}`}>{project.title}</h3>
       <p className="project-summary">{project.summary}</p>
 
-      {!compact && (
-        <ul className="project-highlights">
-          {project.highlights.map((highlight) => (
+      {project.highlights?.length > 0 && (
+        <ul className={compact ? "project-highlights project-highlights-compact" : "project-highlights"}>
+          {(compact ? project.highlights.slice(0, 1) : project.highlights).map((highlight) => (
             <li key={highlight}>{highlight}</li>
           ))}
         </ul>
@@ -140,10 +140,10 @@ const ShowcaseSection = () => {
           <section className="additional-work" aria-labelledby="additional-work-title">
             <div className="additional-work-heading">
               <div>
-                <p className="section-eyebrow">More from the workshop</p>
-                <h3 id="additional-work-title">Additional projects</h3>
+                <p className="section-eyebrow">Further explorations</p>
+                <h3 id="additional-work-title">More work, built with purpose</h3>
                 <p className="additional-work-intro">
-                  Focused builds across product engineering, computer vision, and applied machine learning.
+                  A closer look at focused builds across product engineering, computer vision, and applied machine learning.
                 </p>
               </div>
               <span>{String(additionalProjects.length).padStart(2, "0")} projects</span>
@@ -160,9 +160,15 @@ const ShowcaseSection = () => {
                     onClick={() => setActiveProjectFilter(filter.id)}
                   >
                     {filter.label}
-                    {filter.id === "all" && (
-                      <span>{String(additionalProjects.length).padStart(2, "0")}</span>
-                    )}
+                    <span>
+                      {String(
+                        filter.id === "all"
+                          ? additionalProjects.length
+                          : additionalProjects.filter((project) =>
+                              filter.titles.includes(project.title),
+                            ).length,
+                      ).padStart(2, "0")}
+                    </span>
                   </button>
                 ))}
               </div>
