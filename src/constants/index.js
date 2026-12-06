@@ -8,8 +8,8 @@ const navLinks = [
 ];
 
 const counterItems = [
-  { value: "834", suffix: "", label: "Questions solved · Codolio" },
-  { value: "51", suffix: "", label: "Contests attended · Codolio" },
+  { value: "901", suffix: "", label: "Questions solved · Codolio" },
+  { value: "53", suffix: "", label: "Contests attended · Codolio" },
   { value: "1740", suffix: "", label: "Peak LeetCode contest rating" },
   { value: "8.27", suffix: "/10", label: "B.Tech CSE CGPA" },
 ];
@@ -35,54 +35,140 @@ const abilities = [
 const projects = [
   {
     title: "Abhed",
-    category: "AI Agent Governance Platform",
+    category: "AI agent governance",
     summary:
-      "An AI-agent governance gateway that checks tool calls against deterministic policies before execution and records decisions for traceability.",
+      "An open-source governance gateway that checks agent actions against deterministic policies, requests human approval for sensitive operations, and keeps a tamper-evident audit trail.",
     highlights: [
-      "Added human approval for high-risk actions and SHA-256 binding to the approved action.",
-      "Built a signed, hash-chained audit ledger, a no-code OpenAI-compatible integration, and a JavaScript SDK.",
-      "Deployed with Supabase Postgres for shared state; the repository includes 62 automated tests.",
+      "Human approval is bound to the exact action with SHA-256.",
+      "Signed, hash-chained audit ledger plus an OpenAI-compatible integration and JavaScript SDK.",
+      "62 automated tests documented in the repository.",
     ],
-    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Vercel"],
+    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    image: "https://raw.githubusercontent.com/naitik2043/Abhed/main/preview/Fleet.png",
+    imageAlt: "Abhed fleet governance dashboard",
     liveUrl: "https://abhed.vercel.app/",
     repoUrl: "https://github.com/naitik2043/Abhed",
   },
   {
-    title: "PasteApp",
-    category: "Code & Text Sharing Platform",
+    title: "NagriVanta",
+    category: "Civic technology · Ghaziabad & Noida",
     summary:
-      "A responsive paste manager for creating, organizing, searching, and reviewing code and text snippets.",
+      "An AI-assisted civic reporting and case-management pilot that helps residents report local issues and municipal teams track them through resolution.",
     highlights: [
-      "Implemented create, read, update, and delete workflows with Redux Toolkit state and Local Storage persistence.",
-      "Added title and content search, pinning, view counters, dashboard analytics, and dark mode.",
+      "Resident reporting, department routing, case tracking, and public service scorecards.",
+      "AI supports classification and triage while authorized staff make decisions.",
+      "Independent pilot project; not an official government or emergency-response portal.",
     ],
-    technologies: ["React", "JavaScript", "Redux Toolkit", "Tailwind CSS", "Local Storage"],
+    technologies: ["React", "Node.js", "AI-assisted triage", "Vercel"],
+    image: "https://raw.githubusercontent.com/naitik2043/NagriVanta/main/docs/preview/IssueReport.png",
+    imageAlt: "NagriVanta civic issue reporting form",
+    liveUrl: "https://nagrivanta-web-topaz.vercel.app/",
+    repoUrl: "https://github.com/naitik2043/NagriVanta",
+  },
+  {
+    title: "MannKiDhun",
+    category: "Mood-aware music discovery",
+    summary:
+      "A music discovery app for finding catalogue-backed tracks by mood, natural-language requests, personal preferences, and shared playlists.",
+    highlights: [
+      "Optional expression suggestions require listener confirmation; camera use is not required.",
+      "Includes a music assistant, multilingual discovery, community playlists, and listening insights.",
+    ],
+    technologies: ["React", "Flask", "Python", "SQLite"],
+    image: "https://raw.githubusercontent.com/naitik2043/MannKiDhun/main/preview/Discover.png",
+    imageAlt: "MannKiDhun music discovery screen",
+    liveUrl: "https://mannkidhun.onrender.com/",
+    repoUrl: "https://github.com/naitik2043/MannKiDhun",
+  },
+  {
+    title: "Paste Vault",
+    category: "Developer knowledge workspace",
+    summary:
+      "A private-by-default workspace for reusable code, DSA solutions, and technical notes, designed to make past reasoning easy to find and revisit.",
+    highlights: [
+      "Organizes snippets with collections, version history, analytics, and spaced-repetition reviews.",
+      "Supports controlled sharing and a short-lived LeetMetric sign-in handoff.",
+      "Stores code as text; submitted snippets are not executed.",
+    ],
+    technologies: ["React", "Vite", "JavaScript", "LeetMetric"],
+    image: "https://raw.githubusercontent.com/naitik2043/Paste-App/master/Dashboard.png",
+    imageAlt: "Paste Vault developer workspace dashboard",
     liveUrl: "https://paste-app-wine.vercel.app/",
     repoUrl: "https://github.com/naitik2043/Paste-App",
   },
   {
-    title: "ReUnix",
-    category: "Alumni Connection Platform",
+    title: "EventEase",
+    category: "Event management API",
     summary:
-      "Collaborated on a responsive frontend that connects students and alumni through role-based dashboards and community features.",
+      "A backend-only REST API for event discovery, registrations, seat bookings, waitlists, QR tickets, check-ins, and admin analytics.",
     highlights: [
-      "Built student, alumni, and admin dashboard interfaces with protected routes.",
-      "Implemented demo authentication with React Context and Local Storage, plus interfaces for mentorship, jobs, and events.",
+      "Uses transactional seat booking, cancellation, and FIFO waitlist promotion.",
+      "JWT authentication, role-based access, single-use check-in, and OpenAPI documentation.",
+      "No frontend or public live demo is included in the repository.",
     ],
-    technologies: ["React", "TypeScript", "React Router", "Tailwind CSS", "React Context"],
-    liveUrl: "https://reunix.vercel.app/",
-    repoUrl: "https://github.com/naitik2043/ReUnix",
+    technologies: ["Node.js", "Express", "MongoDB", "OpenAPI", "Docker"],
+    repoUrl: "https://github.com/naitik2043/EventEase",
+  },
+  {
+    title: "Tintoryx",
+    category: "Computer vision · image colorization",
+    summary:
+      "An image-colorization project that pairs practical pretrained DDColor inference with an academic comparison of U-Net and conditional GAN models.",
+    highlights: [
+      "Includes a Streamlit interface, CLI inference, model integrity checks, and Lab color-space processing.",
+      "Evaluates image quality with PSNR and SSIM; the CIFAR-10 experiment is clearly separated from photo inference.",
+    ],
+    technologies: ["Python", "PyTorch", "ONNX Runtime", "Streamlit"],
+    image: "https://raw.githubusercontent.com/naitik2043/Tintoryx/main/outputs/dataset_pair_preview.png",
+    imageAlt: "Tintoryx grayscale and colorized image comparison",
+    repoUrl: "https://github.com/naitik2043/Tintoryx",
+  },
+  {
+    title: "Bitcoin Sentiment Analysis",
+    category: "Data science · Web3",
+    summary:
+      "An end-to-end analysis of how Bitcoin Fear & Greed sentiment relates to historical trader behavior and performance.",
+    highlights: [
+      "Combines data cleaning, feature engineering, exploratory analysis, and visualizations.",
+      "Compares trading patterns and outcomes across different market-sentiment conditions.",
+    ],
+    technologies: ["Python", "Pandas", "NumPy", "Matplotlib", "Jupyter"],
+    repoUrl: "https://github.com/naitik2043/web3-data-analysis",
+  },
+  {
+    title: "TaskOrbit",
+    category: "Student productivity",
+    summary:
+      "A task and productivity app for managing study goals, tracking progress, and building consistent work habits.",
+    highlights: [
+      "Connects everyday task planning with progress tracking and streaks.",
+      "Open-source project; the repository does not list a public demo.",
+    ],
+    technologies: ["JavaScript"],
+    repoUrl: "https://github.com/naitik2043/TaskOrbit",
+  },
+  {
+    title: "House Price Prediction",
+    category: "Applied machine learning",
+    summary:
+      "A California Housing prediction workflow that carries data from preprocessing and model training through saved models and inference.",
+    highlights: [
+      "Combines median imputation, scaling, and one-hot encoding in a Scikit-learn pipeline.",
+      "Uses a stratified train/test split and Random Forest regression.",
+    ],
+    technologies: ["Python", "Scikit-learn", "Pandas", "NumPy"],
+    repoUrl: "https://github.com/naitik2043/house-price-prediction-ml",
   },
   {
     title: "Data Science & ML Projects",
-    category: "Python · Data Analysis · Machine Learning",
+    category: "Machine learning · notebook portfolio",
     summary:
-      "A learning portfolio with 50+ Jupyter notebooks covering Python, statistics, exploratory data analysis, data preparation, and machine-learning workflows.",
+      "A documented learning portfolio with 50+ notebooks across Python, statistics, data preparation, exploratory analysis, and machine learning.",
     highlights: [
-      "Built a California Housing regression workflow with missing-value handling, categorical encoding, feature scaling, and Scikit-learn preprocessing pipelines.",
-      "Trained a TensorFlow/Keras MNIST digit classifier with 97.78% test accuracy; also implemented Iris and smartphone classifiers.",
+      "MNIST digit classifier achieved 97.78% test accuracy with TensorFlow/Keras.",
+      "California Housing workflow covers missing values, categorical encoding, feature scaling, and Scikit-learn preprocessing pipelines.",
     ],
-    technologies: ["Python", "Pandas", "Scikit-learn", "TensorFlow", "Keras", "Jupyter"],
+    technologies: ["Python", "Scikit-learn", "TensorFlow", "Keras", "Jupyter"],
     repoUrl: "https://github.com/naitik2043/data-science-journey",
   },
 ];
@@ -208,7 +294,7 @@ const achievements = [
       "Received the Best Innovators Award for Problem Statement 5: AI Agent Governance and Human Accountability Operating System.",
   },
   {
-    title: "834 Questions Solved",
+    title: "901 Questions Solved",
     detail:
       "Current total displayed on the Codolio coding profile across linked problem-solving platforms.",
   },
@@ -221,7 +307,7 @@ const achievements = [
     detail: "Peak rating: 1461.",
   },
   {
-    title: "51 Coding Contests",
+    title: "53 Coding Contests",
     detail: "Contest attendance total displayed on the Codolio profile.",
   },
 ];
