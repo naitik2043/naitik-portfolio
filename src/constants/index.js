@@ -34,22 +34,6 @@ const abilities = [
 
 const projects = [
   {
-    title: "Abhed",
-    category: "AI agent governance",
-    summary:
-      "An open-source governance gateway that checks agent actions against deterministic policies, requests human approval for sensitive operations, and keeps a tamper-evident audit trail.",
-    highlights: [
-      "Human approval is bound to the exact action with SHA-256.",
-      "Signed, hash-chained audit ledger plus an OpenAI-compatible integration and JavaScript SDK.",
-      "62 automated tests documented in the repository.",
-    ],
-    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
-    image: "https://raw.githubusercontent.com/naitik2043/Abhed/main/preview/Fleet.png",
-    imageAlt: "Abhed fleet governance dashboard",
-    liveUrl: "https://abhed.vercel.app/",
-    repoUrl: "https://github.com/naitik2043/Abhed",
-  },
-  {
     title: "NagriVanta",
     category: "Civic technology · Ghaziabad & Noida",
     summary:
@@ -93,12 +77,25 @@ const projects = [
     technologies: ["JavaScript", "Node.js", "MongoDB", "Vercel"],
     image: "https://raw.githubusercontent.com/naitik2043/leetmetric/main/assets/images/Dashboard.png",
     imageAlt: "LeetMetric DSA progress dashboard",
-    imageSecondary: "https://raw.githubusercontent.com/naitik2043/leetmetric/main/assets/images/Performance%20Intelligence.png",
-    imageSecondaryAlt: "LeetMetric performance intelligence analytics",
     liveUrl: "https://leetmetric-sooty.vercel.app/",
     repoUrl: "https://github.com/naitik2043/leetmetric",
   },
-
+  {
+    title: "Abhed",
+    category: "AI agent governance",
+    summary:
+      "An open-source governance gateway that checks agent actions against deterministic policies, requests human approval for sensitive operations, and keeps a tamper-evident audit trail.",
+    highlights: [
+      "Human approval is bound to the exact action with SHA-256.",
+      "Signed, hash-chained audit ledger plus an OpenAI-compatible integration and JavaScript SDK.",
+      "62 automated tests documented in the repository.",
+    ],
+    technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    image: "https://raw.githubusercontent.com/naitik2043/Abhed/main/preview/Fleet.png",
+    imageAlt: "Abhed fleet governance dashboard",
+    liveUrl: "https://abhed.vercel.app/",
+    repoUrl: "https://github.com/naitik2043/Abhed",
+  },
   {
     title: "Paste Vault",
     category: "Developer knowledge workspace",
@@ -114,6 +111,18 @@ const projects = [
     imageAlt: "Paste Vault developer workspace dashboard",
     liveUrl: "https://paste-app-wine.vercel.app/",
     repoUrl: "https://github.com/naitik2043/Paste-App",
+  },
+  {
+    title: "Data Science & ML Projects",
+    category: "Machine learning · notebook portfolio",
+    summary:
+      "A documented learning portfolio with 50+ notebooks across Python, statistics, data preparation, exploratory analysis, and machine learning.",
+    highlights: [
+      "MNIST digit classifier achieved 97.78% test accuracy with TensorFlow/Keras.",
+      "California Housing workflow covers missing values, categorical encoding, feature scaling, and Scikit-learn preprocessing pipelines.",
+    ],
+    technologies: ["Python", "Scikit-learn", "TensorFlow", "Keras", "Jupyter"],
+    repoUrl: "https://github.com/naitik2043/data-science-journey",
   },
   {
     title: "EventEase",
@@ -178,19 +187,6 @@ const projects = [
     technologies: ["Python", "Scikit-learn", "Pandas", "NumPy"],
     repoUrl: "https://github.com/naitik2043/house-price-prediction-ml",
   },
-  {
-    title: "Data Science & ML Projects",
-    category: "Machine learning · notebook portfolio",
-    summary:
-      "A documented learning portfolio with 50+ notebooks across Python, statistics, data preparation, exploratory analysis, and machine learning.",
-    highlights: [
-      "MNIST digit classifier achieved 97.78% test accuracy with TensorFlow/Keras.",
-      "California Housing workflow covers missing values, categorical encoding, feature scaling, and Scikit-learn preprocessing pipelines.",
-    ],
-    technologies: ["Python", "Scikit-learn", "TensorFlow", "Keras", "Jupyter"],
-    repoUrl: "https://github.com/naitik2043/data-science-journey",
-  },
-];
 
 const education = {
   degree: "Bachelor of Technology in Computer Science and Engineering",
@@ -308,9 +304,9 @@ const skillGroups = [
 
 const achievements = [
   {
-    title: "CodeX 3.0 Winner",
+    title: "CodeX 3.0 Hack Arena — PS-5 Winner",
     detail:
-      "Received the Best Innovators Award for Problem Statement 5: AI Agent Governance and Human Accountability Operating System.",
+      "Secured first place in PS-5: Build an AI Agent Governance and Human Accountability Operating System, as documented on the certificate of achievement.",
   },
   {
     title: "901 Questions Solved",
@@ -333,6 +329,15 @@ const achievements = [
 
 const certifications = [
   {
+    name: "CodeX 3.0 Hack Arena — PS-5 Winner",
+    issuer: "Hack Arena at CodeX 3.0 · PIET, Haryana",
+    date: "October 25, 2026",
+    type: "Certificate of achievement · first place",
+    detail:
+      "Awarded for PS-5: Build an AI Agent Governance and Human Accountability Operating System.",
+    file: "/certificates/codex-3-hack-arena-ps5-winner.pdf",
+  },
+  {
     name: "AWS Certified Cloud Practitioner (CLF-C02)",
     issuer: "Amazon Web Services",
     date: "May 3, 2026 · valid through May 3, 2029",
@@ -345,8 +350,24 @@ const certifications = [
     date: "August 4–September 3, 2026",
     type: "Internship completion certificate · 60 hours",
     detail:
-      "Industry-integrated learning in workflow automation, low-code technologies, and project implementation.",
+      "Industry-integrated learning in workflow automation, low-code technologies, and real-world project implementation.",
     file: "/certificates/pega-national-internship-program.pdf",
+  },
+  {
+    name: "AI & Data Science Internship",
+    issuer: "InternPe",
+    date: "July 13–August 9, 2026",
+    type: "Internship completion certificate",
+    detail:
+      "Role: Intern in AI & Machine Learning, Data Science & Analytics.",
+    file: "/certificates/internpe-ai-data-science-internship.png",
+  },
+  {
+    name: "MongoDB Python Developer Path",
+    issuer: "MongoDB, Inc.",
+    date: "August 10, 2026",
+    type: "Learning path proof of completion",
+    file: "/certificates/mongodb-python-developer-path.pdf",
   },
   {
     name: "The Ultimate Job Ready Data Science Course",
@@ -368,27 +389,6 @@ const certifications = [
     date: "April 17, 2026",
     type: "Course completion certificate",
     file: "/certificates/cisco-networking-essentials.pdf",
-  },
-  {
-    name: "Dart Programming Training: Beginner Level",
-    issuer: "Infosys Springboard",
-    date: "Completed April 7, 2026 · issued April 14, 2026",
-    type: "Course completion certificate",
-    file: "/certificates/dart-programming-beginner.pdf",
-  },
-  {
-    name: "ECMAScript ES6 JavaScript Tutorials",
-    issuer: "Infosys Springboard",
-    date: "Completed April 7, 2026 · issued April 14, 2026",
-    type: "Course completion certificate",
-    file: "/certificates/ecmascript-es6-javascript.pdf",
-  },
-  {
-    name: "RealWorld Projects with Flutter",
-    issuer: "Infosys Springboard",
-    date: "Completed April 7, 2026 · issued April 14, 2026",
-    type: "Course completion certificate",
-    file: "/certificates/real-world-projects-with-flutter.pdf",
   },
   {
     name: "Database Programming with SQL",
@@ -427,6 +427,34 @@ const certifications = [
     type: "English proficiency credential",
     file: "/certificates/pearson-mepro-level-8.pdf",
     verificationUrl: "https://www.credly.com/go/X1kXHOPh",
+  },
+  {
+    name: "Dart Programming Training: Beginner Level",
+    issuer: "Infosys Springboard",
+    date: "Completed April 7, 2026 · issued April 14, 2026",
+    type: "Course completion certificate",
+    file: "/certificates/dart-programming-beginner.pdf",
+  },
+  {
+    name: "ECMAScript ES6 JavaScript Tutorials",
+    issuer: "Infosys Springboard",
+    date: "Completed April 7, 2026 · issued April 14, 2026",
+    type: "Course completion certificate",
+    file: "/certificates/ecmascript-es6-javascript.pdf",
+  },
+  {
+    name: "RealWorld Projects with Flutter",
+    issuer: "Infosys Springboard",
+    date: "Completed April 7, 2026 · issued April 14, 2026",
+    type: "Course completion certificate",
+    file: "/certificates/real-world-projects-with-flutter.pdf",
+  },
+  {
+    name: "InnoTech’26 Department-Level Participation",
+    issuer: "Department of IT & CSE-CS · KIET Deemed to be University",
+    date: "Date not stated on certificate",
+    type: "Annual technical fest participation certificate",
+    file: "/certificates/innotech-26-participation.pdf",
   },
   {
     name: "MSIT Offline Round Participation",
