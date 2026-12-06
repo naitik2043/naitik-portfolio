@@ -2497,7 +2497,7 @@ html[data-theme="light"] .additional-project-filter[aria-pressed="true"] {
 }
 
 .hero-visual-node-governance {
-  top: 39%;
+  top: 12%;
   right: 1%;
   animation-delay: -2.4s;
 }
@@ -2700,18 +2700,24 @@ html[data-theme="light"] .additional-project-filter[aria-pressed="true"] {
   }
 
   .hero-visual-node-product {
-    top: 8%;
+    top: 5%;
     left: 0;
   }
 
   .hero-visual-node-governance {
-    top: 36%;
+    top: 24%;
     right: 0;
   }
 
   .hero-visual-node-data {
-    bottom: 8%;
+    bottom: 5%;
     left: 0;
+  }
+
+  .hero-visual-core {
+    top: 61%;
+    width: 108px;
+    height: 108px;
   }
 
   .hero-visual-node-icon {
@@ -2770,15 +2776,15 @@ html[data-theme="light"] .additional-project-filter[aria-pressed="true"] {
 
 @media (max-width: 380px) {
   .hero-visual-node-product {
-    top: 7%;
+    top: 4%;
   }
 
   .hero-visual-node-governance {
-    top: 35%;
+    top: 23%;
   }
 
   .hero-visual-node-data {
-    bottom: 6%;
+    bottom: 4%;
   }
 
   .hero-visual-node {
