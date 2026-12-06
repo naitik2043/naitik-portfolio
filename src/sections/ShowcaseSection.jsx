@@ -1,6 +1,35 @@
 import TitleHeader from "../components/TitleHeader";
 import { projects } from "../constants";
 
+const ProjectPreview = ({ project, index }) => (
+  <div
+    className={`project-preview project-preview-${index % 4}`}
+    role="img"
+    aria-label={project.imageAlt || `${project.title} project preview`}
+  >
+    <div className="project-preview-grid" aria-hidden="true" />
+    <div className="project-preview-fallback" aria-hidden="true">
+      <span>{project.title.slice(0, 2).toUpperCase()}</span>
+      <small>{project.category}</small>
+    </div>
+    {project.image && (
+      <img
+        src={project.image}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        onError={(event) => {
+          event.currentTarget.style.display = "none";
+        }}
+      />
+    )}
+    <span className="project-preview-label">
+      <span className="project-preview-dot" />
+      {project.liveUrl ? "Live project" : "Project preview"}
+    </span>
+  </div>
+);
+
 const ShowcaseSection = () => {
   return (
     <section
@@ -11,69 +40,76 @@ const ShowcaseSection = () => {
       <div className="max-w-7xl mx-auto">
         <TitleHeader
           id="projects-title"
-          title="Selected Projects"
-          sub="Project work across full-stack development, AI governance, and machine learning"
+          title="Selected work"
+          sub="Products, infrastructure, and applied machine learning built around real problems."
         />
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-14">
+        <div className="project-grid mt-14">
           {projects.map((project, index) => (
-            <article
-              key={project.title}
-              className="border border-white/10 bg-gradient-to-br from-[#101827] to-[#090d14] rounded-2xl p-6 md:p-8 flex flex-col h-full"
-            >
-              <p className="text-sm uppercase tracking-[0.16em] text-sky-200">
-                Featured Project {String(index + 1).padStart(2, "0")}
-              </p>
-              <h3 className="text-2xl md:text-3xl font-semibold mt-3">
-                {project.title}
-              </h3>
-              <p className="text-sky-100/80 mt-1">{project.category}</p>
-              <p className="text-white-50 leading-relaxed mt-5">
-                {project.summary}
-              </p>
+            <article key={project.title} className="project-card group">
+              <ProjectPreview project={project} index={index} />
 
-              <ul className="list-disc ms-5 mt-4 space-y-2 text-white-50">
-                {project.highlights.map((highlight) => (
-                  <li key={highlight}>{highlight}</li>
-                ))}
-              </ul>
+              <div className="project-card-body">
+                <div className="project-card-meta">
+                  <span>{project.category}</span>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                </div>
 
-              <ul
-                aria-label={project.title + " technologies"}
-                className="flex flex-wrap gap-2 mt-6"
-              >
-                {project.technologies.map((technology) => (
-                  <li
-                    key={technology}
-                    className="rounded-full border border-white/15 px-3 py-1 text-sm text-white/80"
-                  >
-                    {technology}
-                  </li>
-                ))}
-              </ul>
+                <h3>{project.title}</h3>
+                <p className="project-summary">{project.summary}</p>
 
-              <div className="flex flex-wrap gap-3 mt-7 pt-5 border-t border-white/10">
-                {project.liveUrl && (
+                <ul className="project-highlights">
+                  {project.highlights.slice(0, 2).map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+
+                <ul
+                  aria-label={project.title + " technologies"}
+                  className="project-tags"
+                >
+                  {project.technologies.map((technology) => (
+                    <li key={technology}>{technology}</li>
+                  ))}
+                </ul>
+
+                <div className="project-links">
+                  {project.liveUrl && (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open live ${project.title} project in a new tab`}
+                      className="project-link project-link-primary"
+                    >
+                      Visit live project <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
                   <a
-                    href={project.liveUrl}
+                    href={project.repoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-lg bg-white text-black px-4 py-2 font-semibold hover:bg-sky-100"
+                    aria-label={`View ${project.title} source code on GitHub in a new tab`}
+                    className="project-link"
                   >
-                    Live demo: {project.title}
+                    Source on GitHub <span aria-hidden="true">↗</span>
                   </a>
-                )}
-                <a
-                  href={project.repoUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-lg border border-white/30 px-4 py-2 font-semibold hover:bg-white/10"
-                >
-                  Source code: {project.title}
-                </a>
+                </div>
               </div>
             </article>
           ))}
+        </div>
+
+        <div className="projects-more">
+          <p>More experiments, coursework, and open-source work live on GitHub.</p>
+          <a
+            href="https://github.com/naitik2043?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="project-link project-link-primary"
+          >
+            Browse all repositories <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>
