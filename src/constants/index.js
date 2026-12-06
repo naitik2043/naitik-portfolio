@@ -81,6 +81,25 @@ const projects = [
     repoUrl: "https://github.com/naitik2043/MannKiDhun",
   },
   {
+    title: "LeetMetric",
+    category: "DSA performance intelligence",
+    summary:
+      "An analytics-led workspace that turns LeetCode activity into clearer practice priorities, revision habits, and measurable DSA progress.",
+    highlights: [
+      "Includes profile analytics, profile comparison, topic signals, and evidence-linked practice recommendations.",
+      "Adds roadmaps, goal tracking, progress snapshots, mistake journaling, and spaced-repetition review.",
+      "Provides mock interview practice and consent-gated AI coaching; submitted code is not executed.",
+    ],
+    technologies: ["JavaScript", "Node.js", "MongoDB", "Vercel"],
+    image: "https://raw.githubusercontent.com/naitik2043/leetmetric/main/assets/images/Dashboard.png",
+    imageAlt: "LeetMetric DSA progress dashboard",
+    imageSecondary: "https://raw.githubusercontent.com/naitik2043/leetmetric/main/assets/images/Performance%20Intelligence.png",
+    imageSecondaryAlt: "LeetMetric performance intelligence analytics",
+    liveUrl: "https://leetmetric-sooty.vercel.app/",
+    repoUrl: "https://github.com/naitik2043/leetmetric",
+  },
+
+  {
     title: "Paste Vault",
     category: "Developer knowledge workspace",
     summary:
