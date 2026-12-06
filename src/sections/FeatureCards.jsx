@@ -23,7 +23,7 @@ const FeatureCards = () => {
         <p>
           I build software and data products across full-stack development,
           AI-agent governance, and applied machine learning. My project work
-          includes Abhed, NagriVanta, MannKiDhun, Paste Vault, backend APIs,
+          includes Abhed, NagriVanta, MannKiDhun, LeetMetric, Paste Vault, backend APIs,
           computer vision, and a data-science portfolio with more than 50
           Jupyter notebooks.
         </p>
