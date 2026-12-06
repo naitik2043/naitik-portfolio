@@ -11,10 +11,18 @@ I’m pursuing a B.Tech in Computer Science and Engineering (2024–2028) with a
 
 ## Featured projects
 
-- **[Abhed](https://github.com/naitik2043/Abhed)** — AI-agent governance gateway that evaluates tool calls against deterministic policies, routes high-risk actions for human approval, and records decisions in a signed, hash-chained audit ledger. Includes an OpenAI-compatible integration and JavaScript SDK.
-- **[PasteApp](https://github.com/naitik2043/Paste-App)** — React-based code and text manager with CRUD workflows, search, pinning, analytics, Redux Toolkit state, and Local Storage persistence.
-- **[ReUnix](https://github.com/naitik2043/ReUnix)** — Collaborative alumni-connection frontend with student, alumni, and admin dashboards, protected routes, and mentorship, jobs, and events interfaces.
-- **[Data Science & ML Projects](https://github.com/naitik2043/data-science-journey)** — 50+ Jupyter notebooks covering Python, statistics, data preparation, exploratory analysis, and machine learning. Includes a TensorFlow/Keras MNIST classifier with 97.78% test accuracy and a California Housing regression workflow.
+The portfolio highlights these selected projects, pairing repository evidence with working demos where available:
+
+- **[Abhed](https://github.com/naitik2043/Abhed)** — AI-agent governance gateway with deterministic policy checks, human approvals, and a tamper-evident audit ledger. [Live app](https://abhed.vercel.app/)
+- **[NagriVanta](https://github.com/naitik2043/NagriVanta)** — AI-assisted civic reporting and case management pilot for Ghaziabad and Noida. [Live app](https://nagrivanta-web-topaz.vercel.app/)
+- **[MannKiDhun](https://github.com/naitik2043/MannKiDhun)** — Mood-aware music discovery with optional expression suggestions, catalogue-backed recommendations, and community playlists. [Live app](https://mannkidhun.onrender.com/)
+- **[Paste Vault](https://github.com/naitik2043/Paste-App)** — Private-by-default developer workspace for code, DSA solutions, and technical notes. [Live app](https://paste-app-wine.vercel.app/)
+- **[EventEase](https://github.com/naitik2043/EventEase)** — Backend-only event-management API with transactional seat bookings, FIFO waitlists, QR tickets, and check-ins.
+- **[Tintoryx](https://github.com/naitik2043/Tintoryx)** — Image colorization with DDColor inference and a separate U-Net/cGAN training experiment.
+- **[Bitcoin Sentiment Analysis](https://github.com/naitik2043/web3-data-analysis)** — Data analysis of market sentiment and historical trader performance.
+- **[TaskOrbit](https://github.com/naitik2043/TaskOrbit)** — Student productivity app for task tracking, progress, and work streaks.
+- **[House Price Prediction](https://github.com/naitik2043/house-price-prediction-ml)** — California Housing prediction pipeline with preprocessing and Random Forest regression.
+- **[Data Science & ML Projects](https://github.com/naitik2043/data-science-journey)** — 50+ learning notebooks, including an MNIST classifier with 97.78% test accuracy.
 
 ## Technical areas
 
@@ -29,7 +37,7 @@ I’m pursuing a B.Tech in Computer Science and Engineering (2024–2028) with a
 ## Achievements
 
 - **CodeX 3.0 Winner** — Best Innovators Award for the AI Agent Governance and Human Accountability Operating System problem statement.
-- **Competitive programming** — 834 questions solved, 51 contests attended, and a peak LeetCode contest rating of 1740, as listed on the linked profiles and submitted resumes.
+- **Competitive programming** — 901 questions solved, 53 contests attended, and a peak LeetCode contest rating of 1740, as listed on the linked profiles and submitted resumes.
 - **CodeChef** — 2-Star, peak rating 1461.
 
 ## Certifications
