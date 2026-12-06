@@ -23,15 +23,16 @@ const FeatureCards = () => {
         <p>
           I build software and data products across full-stack development,
           AI-agent governance, and applied machine learning. My project work
-          includes Abhed, PasteApp, ReUnix, and a data-science portfolio with
-          more than 50 Jupyter notebooks.
+          includes Abhed, NagriVanta, MannKiDhun, Paste Vault, backend APIs,
+          computer vision, and a data-science portfolio with more than 50
+          Jupyter notebooks.
         </p>
         <p>
           I received the CodeX 3.0 Best Innovators Award for an AI-agent
-          governance and human-accountability solution. I have solved 834
-          coding questions, attended 51 contests, and reached a peak LeetCode
-          contest rating of 1740. I’m open to software engineering and data
-          science internship opportunities.
+          governance and human-accountability solution. My Codolio profile
+          currently lists 901 questions solved and 53 contests attended; my
+          peak LeetCode contest rating is 1740. I’m open to software engineering
+          and data science internship opportunities.
         </p>
       </div>
 
