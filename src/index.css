@@ -2939,3 +2939,43 @@ html[data-theme="light"] .additional-project-filter[aria-pressed="true"] {
     animation-duration: 1.8s;
   }
 }
+
+
+/* Keep compact project rows within the content column and let cards size to their own content. */
+.additional-work {
+  width: 100%;
+  min-width: 0;
+}
+
+.project-grid-compact {
+  display: grid;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 20px;
+}
+
+.project-card-compact {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  align-self: start;
+}
+
+.project-card-compact .project-card-body,
+.project-card-compact .project-summary,
+.project-card-compact .project-tags {
+  min-width: 0;
+}
+
+.project-card-compact .project-summary {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .project-grid-compact {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
