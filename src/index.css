@@ -2163,3 +2163,41 @@ html[data-theme="light"] .project-card {
     transition: none;
   }
 }
+
+@media (max-width: 767px) {
+  .navbar .logo {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .navbar .mobile-nav {
+    scrollbar-width: none;
+    overscroll-behavior-inline: contain;
+  }
+
+  .navbar .mobile-nav::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar {
+    padding-inline: 14px;
+  }
+
+  .navbar .header-actions {
+    gap: 7px;
+  }
+
+  .navbar .logo {
+    font-size: 1rem;
+  }
+
+  .navbar .theme-toggle {
+    padding-inline: 9px;
+  }
+
+  .navbar .contact-btn .inner {
+    padding-inline: 12px;
+  }
+}
