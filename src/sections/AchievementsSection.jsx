@@ -77,9 +77,9 @@ const AchievementsSection = () => {
                     href={certification.file}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`View ${certification.name} certificate PDF in a new tab`}
+                    aria-label={`View ${certification.name} certificate document in a new tab`}
                   >
-                    View certificate (PDF)
+                    View certificate
                   </a>
                   {certification.verificationUrl && (
                     <a
