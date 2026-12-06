@@ -4,9 +4,9 @@ import toast from "react-hot-toast";
 
 import TitleHeader from "../components/TitleHeader";
 
-const ContactExperience = lazy(() =>
-  import("../components/Models/contact/ContactExperience"),
-);
+const loadContactExperience = () =>
+  import("../components/Models/contact/ContactExperience");
+const ContactExperience = lazy(loadContactExperience);
 
 const Contact = () => {
   const formRef = useRef(null);
@@ -36,7 +36,7 @@ const Contact = () => {
           observer.disconnect();
         }
       },
-      { rootMargin: "180px 0px" },
+      { rootMargin: "1400px 0px" },
     );
 
     observer.observe(scene);
@@ -163,17 +163,17 @@ const Contact = () => {
             </div>
           </div>
 
-          <div className="xl:col-span-7 min-h-[320px]" aria-hidden="true">
+          <div className="contact-scene-column xl:col-span-7" aria-hidden="true">
             <div
               ref={sceneRef}
-              className="contact-scene bg-[#cd7c2e] w-full h-full rounded-3xl overflow-hidden hover:cursor-grab"
+              className="contact-scene w-full h-full rounded-3xl overflow-hidden hover:cursor-grab"
             >
               {showExperience ? (
-                <Suspense fallback={<div className="contact-scene-placeholder" />}>
+                <Suspense fallback={<div className="contact-scene-placeholder"><span className="contact-scene-loading"><span className="contact-scene-spinner" />Preparing the workspace</span></div>}>
                   <ContactExperience />
                 </Suspense>
               ) : (
-                <div className="contact-scene-placeholder" />
+                <div className="contact-scene-placeholder"><span className="contact-scene-loading"><span className="contact-scene-spinner" />Preparing the workspace</span></div>
               )}
             </div>
           </div>
