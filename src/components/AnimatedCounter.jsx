@@ -5,18 +5,20 @@ const AnimatedCounter = () => {
     <section
       id="metrics"
       aria-label="Profile metrics"
-      className="padding-x-lg xl:mt-0 mt-32"
+      className="metrics-section"
     >
-      <dl className="mx-auto grid-4-cols">
-        {counterItems.map((item) => (
-          <div
-            key={item.label}
-            className="bg-zinc-900 rounded-lg p-6 md:p-10 flex flex-col justify-center"
-          >
-            <dd className="text-white-50 text-4xl md:text-5xl font-bold mb-2">
-              {item.value}{item.suffix}
+      <dl className="metrics-grid">
+        {counterItems.map((item, index) => (
+          <div className="metric-card" key={item.label}>
+            <dt className="metric-label">
+              <span className="metric-index" aria-hidden="true">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              {item.label}
+            </dt>
+            <dd className="metric-value">
+              {item.value}<span>{item.suffix}</span>
             </dd>
-            <dt className="text-white-50 text-base md:text-lg">{item.label}</dt>
           </div>
         ))}
       </dl>
