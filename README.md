@@ -16,6 +16,7 @@ The portfolio highlights these selected projects, pairing repository evidence wi
 - **[Abhed](https://github.com/naitik2043/Abhed)** — AI-agent governance gateway with deterministic policy checks, human approvals, and a tamper-evident audit ledger. [Live app](https://abhed.vercel.app/)
 - **[NagriVanta](https://github.com/naitik2043/NagriVanta)** — AI-assisted civic reporting and case management pilot for Ghaziabad and Noida. [Live app](https://nagrivanta-web-topaz.vercel.app/)
 - **[MannKiDhun](https://github.com/naitik2043/MannKiDhun)** — Mood-aware music discovery with optional expression suggestions, catalogue-backed recommendations, and community playlists. [Live app](https://mannkidhun.onrender.com/)
+- **[LeetMetric](https://github.com/naitik2043/leetmetric)** — DSA analytics workspace with profile insights, roadmaps, mistake journaling, spaced-repetition review, and mock interviews. [Live app](https://leetmetric-sooty.vercel.app/)
 - **[Paste Vault](https://github.com/naitik2043/Paste-App)** — Private-by-default developer workspace for code, DSA solutions, and technical notes. [Live app](https://paste-app-wine.vercel.app/)
 - **[EventEase](https://github.com/naitik2043/EventEase)** — Backend-only event-management API with transactional seat bookings, FIFO waitlists, QR tickets, and check-ins.
 - **[Tintoryx](https://github.com/naitik2043/Tintoryx)** — Image colorization with DDColor inference and a separate U-Net/cGAN training experiment.
