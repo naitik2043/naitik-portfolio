@@ -25,7 +25,7 @@ const ProjectPreview = ({ project, index }) => (
     )}
     <span className="project-preview-label">
       <span className="project-preview-dot" />
-      {project.liveUrl ? "Live project" : "Project preview"}
+      {project.image ? "Screenshot preview" : project.liveUrl ? "Live demo available" : "Repository project"}
     </span>
   </div>
 );
@@ -59,7 +59,7 @@ const ShowcaseSection = () => {
                 <p className="project-summary">{project.summary}</p>
 
                 <ul className="project-highlights">
-                  {project.highlights.slice(0, 2).map((highlight) => (
+                  {project.highlights.map((highlight) => (
                     <li key={highlight}>{highlight}</li>
                   ))}
                 </ul>
