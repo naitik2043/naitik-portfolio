@@ -188,6 +188,8 @@ const projects = [
     repoUrl: "https://github.com/naitik2043/house-price-prediction-ml",
   },
 
+];
+
 const education = {
   degree: "Bachelor of Technology in Computer Science and Engineering",
   institution: "KIET Deemed to be University",
