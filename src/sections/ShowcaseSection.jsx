@@ -1,3 +1,4 @@
+import { useState } from "react";
 import TitleHeader from "../components/TitleHeader";
 import { projects } from "../constants";
 
@@ -91,6 +92,25 @@ const ProjectCard = ({ project, index, compact = false }) => (
 const ShowcaseSection = () => {
   const featuredProjects = projects.slice(0, 6);
   const additionalProjects = projects.slice(6);
+  const additionalProjectFilters = [
+    { id: "all", label: "All projects", titles: [] },
+    { id: "product", label: "Products & APIs", titles: ["EventEase", "TaskOrbit"] },
+    { id: "vision", label: "AI & vision", titles: ["Tintoryx"] },
+    {
+      id: "data",
+      label: "Data & machine learning",
+      titles: ["Bitcoin Sentiment Analysis", "House Price Prediction"],
+    },
+  ];
+  const [activeProjectFilter, setActiveProjectFilter] = useState("all");
+  const visibleAdditionalProjects =
+    activeProjectFilter === "all"
+      ? additionalProjects
+      : additionalProjects.filter((project) =>
+          additionalProjectFilters
+            .find((filter) => filter.id === activeProjectFilter)
+            ?.titles.includes(project.title),
+        );
 
   return (
     <section
@@ -122,16 +142,42 @@ const ShowcaseSection = () => {
               <div>
                 <p className="section-eyebrow">More from the workshop</p>
                 <h3 id="additional-work-title">Additional projects</h3>
+                <p className="additional-work-intro">
+                  Focused builds across product engineering, computer vision, and applied machine learning.
+                </p>
               </div>
               <span>{String(additionalProjects.length).padStart(2, "0")} projects</span>
             </div>
 
+            <div className="additional-project-toolbar">
+              <div className="additional-project-filters" role="group" aria-label="Filter additional projects by category">
+                {additionalProjectFilters.map((filter) => (
+                  <button
+                    key={filter.id}
+                    type="button"
+                    className="additional-project-filter"
+                    aria-pressed={activeProjectFilter === filter.id}
+                    onClick={() => setActiveProjectFilter(filter.id)}
+                  >
+                    {filter.label}
+                    {filter.id === "all" && (
+                      <span>{String(additionalProjects.length).padStart(2, "0")}</span>
+                    )}
+                  </button>
+                ))}
+              </div>
+              <p className="additional-project-count" aria-live="polite">
+                Showing <strong>{String(visibleAdditionalProjects.length).padStart(2, "0")}</strong> of{" "}
+                {String(additionalProjects.length).padStart(2, "0")}
+              </p>
+            </div>
+
             <div className="project-grid project-grid-compact">
-              {additionalProjects.map((project, index) => (
+              {visibleAdditionalProjects.map((project) => (
                 <ProjectCard
                   key={project.title}
                   project={project}
-                  index={index + featuredProjects.length}
+                  index={projects.indexOf(project)}
                   compact
                 />
               ))}
