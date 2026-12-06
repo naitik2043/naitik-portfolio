@@ -2201,3 +2201,108 @@ html[data-theme="light"] .project-card {
     padding-inline: 12px;
   }
 }
+
+/* Additional projects discovery controls */
+.additional-work-intro {
+  max-width: 560px;
+  margin-top: 12px;
+  color: var(--page-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.additional-project-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px 0 18px;
+}
+
+.additional-project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.additional-project-filter {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0 14px;
+  background: var(--surface-1);
+  color: var(--page-muted);
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease, transform 160ms ease;
+}
+
+.additional-project-filter:hover {
+  border-color: color-mix(in srgb, var(--accent) 58%, var(--line));
+  color: var(--page-ink);
+  transform: translateY(-1px);
+}
+
+.additional-project-filter[aria-pressed="true"] {
+  border-color: var(--page-ink);
+  background: var(--page-ink);
+  color: var(--page-bg);
+}
+
+html[data-theme="light"] .additional-project-filter[aria-pressed="true"] {
+  border-color: #142131;
+  background: #142131;
+  color: #fff;
+}
+
+.additional-project-filter span {
+  display: inline-grid;
+  min-width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 999px;
+  background: var(--accent-wash);
+  color: inherit;
+  font-size: 0.64rem;
+}
+
+.additional-project-count {
+  flex: 0 0 auto;
+  color: var(--page-muted);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.additional-project-count strong {
+  color: var(--page-ink);
+}
+
+@media (max-width: 767px) {
+  .additional-project-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .additional-project-filters {
+    gap: 7px;
+  }
+
+  .additional-project-filter {
+    min-height: 36px;
+    padding-inline: 11px;
+    font-size: 0.7rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .additional-project-filter {
+    transition: none;
+  }
+}
