@@ -1,9 +1,5 @@
-import { lazy, Suspense, useState } from "react";
+import HeroVisual from "../components/HeroVisual";
 import AnimatedCounter from "../components/AnimatedCounter";
-
-const HeroExperience = lazy(() =>
-  import("../components/Models/hero_models/HeroExperience"),
-);
 
 const ArrowIcon = () => (
   <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
@@ -12,8 +8,6 @@ const ArrowIcon = () => (
 );
 
 const Hero = () => {
-  const [showExperience, setShowExperience] = useState(false);
-
   return (
     <section id="hero" className="hero-section" aria-labelledby="hero-title">
       <div className="hero-layout">
@@ -67,33 +61,7 @@ const Hero = () => {
           </div>
         </header>
 
-        <figure className="hero-3d-layout" aria-label="Interactive 3D workspace">
-          {showExperience ? (
-            <Suspense
-              fallback={
-                <div className="hero-scene-placeholder hero-scene-loading" role="status">
-                  Loading the interactive workspace…
-                </div>
-              }
-            >
-              <HeroExperience />
-            </Suspense>
-          ) : (
-            <div className="hero-scene-placeholder">
-              <div className="hero-scene-prompt">
-                <span className="hero-scene-kicker">A workspace in progress</span>
-                <button
-                  className="hero-scene-load"
-                  type="button"
-                  onClick={() => setShowExperience(true)}
-                >
-                  Explore the room <ArrowIcon />
-                </button>
-              </div>
-              <span className="hero-scene-index" aria-hidden="true">01 / 03</span>
-            </div>
-          )}
-        </figure>
+        <HeroVisual />
       </div>
 
       <AnimatedCounter />
