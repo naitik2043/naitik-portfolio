@@ -114,14 +114,15 @@ const projects = [
   },
   {
     title: "Data Science & ML Projects",
-    category: "Machine learning · notebook portfolio",
+    category: "Data science · applied learning",
     summary:
-      "A documented learning portfolio with 50+ notebooks across Python, statistics, data preparation, exploratory analysis, and machine learning.",
+      "A structured, hands-on portfolio following the data workflow from Python and statistical foundations through analysis, visualization, and predictive modeling.",
     highlights: [
-      "MNIST digit classifier achieved 97.78% test accuracy with TensorFlow/Keras.",
-      "California Housing workflow covers missing values, categorical encoding, feature scaling, and Scikit-learn preprocessing pipelines.",
+      "Builds practical depth in NumPy, Pandas, data collection, exploratory analysis, feature preparation, and model evaluation.",
+      "Applied notebooks cover house-price regression, Iris and smartphone classification, and handwritten-digit recognition with neural networks.",
+      "Mini projects explore social-network recommendations and analysis of Bangalore's developer community.",
     ],
-    technologies: ["Python", "Scikit-learn", "TensorFlow", "Keras", "Jupyter"],
+    technologies: ["Python", "Pandas", "Scikit-learn", "TensorFlow", "Jupyter"],
     repoUrl: "https://github.com/naitik2043/data-science-journey",
   },
   {
