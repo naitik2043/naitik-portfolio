@@ -136,6 +136,30 @@ const projects = [
     repoUrl: "https://github.com/naitik2043/web3-data-analysis",
   },
   {
+    title: "TaskOrbit",
+    category: "Student productivity",
+    summary:
+      "A task and productivity app for managing study goals, tracking progress, and building consistent work habits.",
+    highlights: [
+      "Connects everyday task planning with progress tracking and streaks.",
+      "Open-source project; the repository does not list a public demo.",
+    ],
+    technologies: ["JavaScript"],
+    repoUrl: "https://github.com/naitik2043/TaskOrbit",
+  },
+  {
+    title: "House Price Prediction",
+    category: "Applied machine learning",
+    summary:
+      "A California Housing prediction workflow that carries data from preprocessing and model training through saved models and inference.",
+    highlights: [
+      "Combines median imputation, scaling, and one-hot encoding in a Scikit-learn pipeline.",
+      "Uses a stratified train/test split and Random Forest regression.",
+    ],
+    technologies: ["Python", "Scikit-learn", "Pandas", "NumPy"],
+    repoUrl: "https://github.com/naitik2043/house-price-prediction-ml",
+  },
+  {
     title: "Data Science & ML Projects",
     category: "Machine learning · notebook portfolio",
     summary:
@@ -270,7 +294,7 @@ const achievements = [
       "Received the Best Innovators Award for Problem Statement 5: AI Agent Governance and Human Accountability Operating System.",
   },
   {
-    title: "834 Questions Solved",
+    title: "901 Questions Solved",
     detail:
       "Current total displayed on the Codolio coding profile across linked problem-solving platforms.",
   },
@@ -283,7 +307,7 @@ const achievements = [
     detail: "Peak rating: 1461.",
   },
   {
-    title: "51 Coding Contests",
+    title: "53 Coding Contests",
     detail: "Contest attendance total displayed on the Codolio profile.",
   },
 ];
