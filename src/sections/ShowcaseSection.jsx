@@ -1,34 +1,46 @@
 import TitleHeader from "../components/TitleHeader";
 import { projects } from "../constants";
 
-const ProjectPreview = ({ project, index }) => (
-  <div
-    className={`project-preview project-preview-${index % 4}`}
-    role="img"
-    aria-label={project.imageAlt || `${project.title} project preview`}
-  >
-    <div className="project-preview-grid" aria-hidden="true" />
-    <div className="project-preview-fallback" aria-hidden="true">
-      <span>{project.title.slice(0, 2).toUpperCase()}</span>
-      <small>{project.category}</small>
-    </div>
-    {project.image && (
-      <img
-        src={project.image}
-        alt=""
-        loading="lazy"
-        decoding="async"
-        onError={(event) => {
-          event.currentTarget.style.display = "none";
-        }}
-      />
-    )}
-    <span className="project-preview-label">
-      <span className="project-preview-dot" />
-      {project.image ? "Screenshot preview" : project.liveUrl ? "Live demo available" : "Repository project"}
-    </span>
-  </div>
-);
+const ProjectPreview = ({ project, index }) => {
+  if (!project.image) return null;
+
+  return (
+    <figure
+      className={`project-preview project-preview-${index % 4}`}
+      aria-label={`${project.title} screenshot preview`}
+    >
+      <div
+        className={`project-preview-images${project.imageSecondary ? " is-split" : ""}`}
+      >
+        <img
+          src={project.image}
+          alt={project.imageAlt || `${project.title} screenshot`}
+          loading="lazy"
+          decoding="async"
+          onError={(event) => {
+            const preview = event.currentTarget.closest(".project-preview");
+            if (preview) preview.hidden = true;
+          }}
+        />
+        {project.imageSecondary && (
+          <img
+            src={project.imageSecondary}
+            alt={project.imageSecondaryAlt || `${project.title} second screenshot`}
+            loading="lazy"
+            decoding="async"
+            onError={(event) => {
+              event.currentTarget.style.display = "none";
+            }}
+          />
+        )}
+      </div>
+      <figcaption className="project-preview-label">
+        <span className="project-preview-dot" />
+        Repository screenshot
+      </figcaption>
+    </figure>
+  );
+};
 
 const ShowcaseSection = () => {
   return (
