@@ -11,20 +11,19 @@ I’m pursuing a B.Tech in Computer Science and Engineering (2024–2028) with a
 
 ## Featured projects
 
-The portfolio highlights these selected projects, pairing repository evidence with working demos where available:
+The projects are ordered to lead with the products and work you asked to feature. Live demos are linked where available.
 
-- **[Abhed](https://github.com/naitik2043/Abhed)** — AI-agent governance gateway with deterministic policy checks, human approvals, and a tamper-evident audit ledger. [Live app](https://abhed.vercel.app/)
 - **[NagriVanta](https://github.com/naitik2043/NagriVanta)** — AI-assisted civic reporting and case management pilot for Ghaziabad and Noida. [Live app](https://nagrivanta-web-topaz.vercel.app/)
 - **[MannKiDhun](https://github.com/naitik2043/MannKiDhun)** — Mood-aware music discovery with optional expression suggestions, catalogue-backed recommendations, and community playlists. [Live app](https://mannkidhun.onrender.com/)
 - **[LeetMetric](https://github.com/naitik2043/leetmetric)** — DSA analytics workspace with profile insights, roadmaps, mistake journaling, spaced-repetition review, and mock interviews. [Live app](https://leetmetric-sooty.vercel.app/)
+- **[Abhed](https://github.com/naitik2043/Abhed)** — AI-agent governance gateway with deterministic policy checks, human approvals, and a tamper-evident audit ledger. [Live app](https://abhed.vercel.app/)
 - **[Paste Vault](https://github.com/naitik2043/Paste-App)** — Private-by-default developer workspace for code, DSA solutions, and technical notes. [Live app](https://paste-app-wine.vercel.app/)
+- **[Data Science & ML Projects](https://github.com/naitik2043/data-science-journey)** — 50+ learning notebooks, including an MNIST classifier with 97.78% test accuracy.
 - **[EventEase](https://github.com/naitik2043/EventEase)** — Backend-only event-management API with transactional seat bookings, FIFO waitlists, QR tickets, and check-ins.
 - **[Tintoryx](https://github.com/naitik2043/Tintoryx)** — Image colorization with DDColor inference and a separate U-Net/cGAN training experiment.
 - **[Bitcoin Sentiment Analysis](https://github.com/naitik2043/web3-data-analysis)** — Data analysis of market sentiment and historical trader performance.
 - **[TaskOrbit](https://github.com/naitik2043/TaskOrbit)** — Student productivity app for task tracking, progress, and work streaks.
 - **[House Price Prediction](https://github.com/naitik2043/house-price-prediction-ml)** — California Housing prediction pipeline with preprocessing and Random Forest regression.
-- **[Data Science & ML Projects](https://github.com/naitik2043/data-science-journey)** — 50+ learning notebooks, including an MNIST classifier with 97.78% test accuracy.
-
 ## Technical areas
 
 - **Languages:** C++, Python, JavaScript, TypeScript, SQL, PL/SQL
@@ -43,7 +42,7 @@ The portfolio highlights these selected projects, pairing repository evidence wi
 
 ## Certifications
 
-The portfolio lists 14 certificates with PDF links, issuer details, dates, and verification links where available. Certificate files are in [public/certificates](public/certificates).
+The portfolio lists 18 credentials, awards, and participation records with source documents, issuer details, dates, and verification links where available. Certificate files are in [public/certificates](public/certificates).
 
 ## Portfolio features
 
@@ -75,3 +74,4 @@ The contact form uses EmailJS. Configure the required VITE_APP_EMAILJS_* environ
 ## Deployment
 
 The production site is hosted on Vercel and connected to this repository. Commits to main trigger production deployments.
+
