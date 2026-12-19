@@ -1,173 +1,226 @@
-<!-- Naitik Gupta | Developer Portfolio -->
+<!--
+  Naitik Gupta — Developer Portfolio
+  A product-focused engineering portfolio built with React, Vite and Three.js.
+-->
 
 <div align="center">
 
 # Naitik Gupta
 
-### Computer Science & Engineering Student · Software Developer · DSA Enthusiast
+### Software Engineer in the making · Full-Stack Development · AI Systems · Data Science
 
-Building practical products across full-stack development, AI systems, and applied machine learning.
+I build thoughtful software products — from interactive web experiences and developer tools to AI-enabled systems and applied machine-learning projects.
 
 <p>
-  <a href="https://naitikgupta.vercel.app"><strong>Portfolio</strong></a> ·
-  <a href="https://github.com/naitik2043"><strong>GitHub</strong></a> ·
-  <a href="https://www.linkedin.com/in/naitik2043/"><strong>LinkedIn</strong></a> ·
+  <a href="https://naitikgupta.vercel.app"><strong>Explore Portfolio ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/naitik2043"><strong>GitHub</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/naitik2043/"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://codolio.com/profile/Naitik_Gupta"><strong>Codolio</strong></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-Full--Stack%20%7C%20AI%20%7C%20DSA-2563EB?style=for-the-badge" alt="Focus areas">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Internships-16A34A?style=for-the-badge" alt="Open to internships">
+  <img src="https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white" alt="React 19">
+  <img src="https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 7">
+  <img src="https://img.shields.io/badge/Three.js-WebGL-black?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4">
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Internship%20Opportunities-16A34A?style=flat-square" alt="Open to internship opportunities">
+  <img src="https://img.shields.io/badge/Focus-Product%20Engineering%20%7C%20AI%20%7C%20DSA-2563EB?style=flat-square" alt="Focus areas">
 </p>
 
 </div>
 
 ---
 
-## Portfolio Preview
+## The portfolio
+
+This repository contains the source code for my personal developer portfolio. It is designed as a concise, interactive overview of the products I have built, the engineering areas I am exploring, and the work I am proud to share.
 
 <p align="center">
   <a href="https://naitikgupta.vercel.app">
-    <img src="previews/home.png" alt="Preview of Naitik Gupta's personal developer portfolio homepage" width="100%">
+    <img src="previews/home.png" alt="Homepage preview of Naitik Gupta's developer portfolio" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <sub>A snapshot of my portfolio — explore the live website for projects, skills, achievements, certifications, and contact details.</sub>
+  <sub>Live experience: <a href="https://naitikgupta.vercel.app">naitikgupta.vercel.app</a></sub>
 </p>
 
----
+## What you'll find
 
-## About Me
-
-I'm pursuing a **B.Tech in Computer Science and Engineering (2024–2028)** at **KIET Deemed to be University**. I enjoy turning ideas into useful software and exploring the engineering behind reliable, user-focused products.
-
-My work spans **full-stack web development, AI-powered applications, developer productivity tools, and data science**. I also actively practice data structures and algorithms and contribute to open-source projects.
-
-I'm interested in **software engineering and data science internship opportunities** where I can learn from experienced teams, contribute to real-world products, and grow as an engineer.
-
----
-
-## Featured Projects
-
-A selection of projects that demonstrates my work across product development, AI, backend engineering, and machine learning.
-
-| Project | What it does | Links |
-| --- | --- | --- |
-| **NagriVanta** | AI-assisted civic issue reporting and case management pilot for residents and municipal teams in Ghaziabad and Noida. | [Live App](https://nagrivanta-web-topaz.vercel.app/) · [Source](https://github.com/naitik2043/NagriVanta) |
-| **MannKiDhun** | Mood-aware music discovery with optional expression suggestions, catalogue-backed recommendations, and community playlists. | [Live App](https://mannkidhun.onrender.com/) · [Source](https://github.com/naitik2043/MannKiDhun) |
-| **LeetMetric** | DSA performance workspace with coding-profile analytics, roadmaps, mistake journaling, spaced-repetition revision, and mock interviews. | [Live App](https://leetmetric-sooty.vercel.app/) · [Source](https://github.com/naitik2043/leetmetric) |
-| **Abhed** | AI-agent governance gateway with deterministic policy checks, human approvals, and a tamper-evident audit ledger. | [Live App](https://abhed.vercel.app/) · [Source](https://github.com/naitik2043/Abhed) |
-| **Paste Vault** | Private-by-default developer workspace for code snippets, DSA solutions, technical notes, collections, and revision history. | [Live App](https://paste-app-wine.vercel.app/) · [Source](https://github.com/naitik2043/Paste-App) |
-| **Data Science & ML Projects** | A structured collection of 50+ learning notebooks and practical implementations, including an MNIST classifier with 97.78% test accuracy. | [Source](https://github.com/naitik2043/data-science-journey) |
-| **EventEase** | Backend-only event management REST API featuring transactional seat bookings, FIFO waitlists, QR tickets, and check-ins. | [Source](https://github.com/naitik2043/EventEase) |
-| **Tintoryx** | Image colorization project using pretrained DDColor inference alongside a separate U-Net and conditional GAN experiment. | [Source](https://github.com/naitik2043/Tintoryx) |
-| **Bitcoin Sentiment Analysis** | Exploratory analysis of Bitcoin market sentiment and historical trader performance. | [Source](https://github.com/naitik2043/web3-data-analysis) |
-| **TaskOrbit** | Student productivity dashboard focused on task organization, progress tracking, and work consistency. | [Source](https://github.com/naitik2043/TaskOrbit) |
-| **House Price Prediction** | California Housing regression pipeline with preprocessing, feature transformation, and Random Forest prediction. | [Source](https://github.com/naitik2043/house-price-prediction-ml) |
-
----
-
-## Technical Skills
-
-| Area | Technologies and concepts |
+| Area | What it includes |
 | --- | --- |
-| **Programming languages** | C++, Python, JavaScript, TypeScript, SQL, PL/SQL |
-| **Frontend development** | React, Next.js, React Router, HTML5, CSS3, Tailwind CSS, responsive UI |
-| **Backend development** | Node.js, REST APIs, API gateways, Redux Toolkit, React Context, JavaScript SDKs |
-| **Databases** | PostgreSQL, Supabase, MySQL, MongoDB |
-| **Data science & ML** | NumPy, Pandas, data cleaning, EDA, feature engineering, Scikit-learn, regression, classification, TensorFlow, Keras, model evaluation |
-| **AI systems** | Deterministic policy evaluation, agent tool-call governance, human-in-the-loop approvals, SHA-256 action binding, hash-chained audit ledgers |
-| **Tools & foundations** | Git, GitHub, AWS cloud concepts, Flutter, Dart, Linux fundamentals, networking, data structures and algorithms |
+| **Selected projects** | Product-focused case studies with context, implementation highlights, technology choices, source code and live demos where available. |
+| **About & focus areas** | My approach to software engineering, AI-agent governance and applied machine learning. |
+| **Technical skills** | An organized view of programming languages, frontend, backend, databases, AI/ML and engineering foundations. |
+| **Education** | B.Tech in Computer Science and Engineering at KIET Deemed to be University (2024–2028), currently listed CGPA 8.27/10. |
+| **Achievements** | Hackathon recognition and competitive-programming milestones. |
+| **Certifications** | Credential details, issuer information, dates, certificate documents and verification links where available. |
+| **Contact** | A contact form powered by EmailJS, plus direct professional links. |
 
----
+## Selected work
 
-## Achievements
+A few projects represented in the portfolio:
 
-- **CodeX 3.0 Winner — Best Innovators Award:** Recognized for the AI Agent Governance and Human Accountability Operating System problem statement.
-- **LeetCode:** 901 problems solved, 53 contests attended, and a peak contest rating of **1,740**.
-- **CodeChef:** **2-Star**, with a peak rating of **1,461**.
+| Project | Problem space | What I built |
+| --- | --- | --- |
+| [**Abhed**](https://github.com/naitik2043/Abhed) | AI-agent governance | A policy gateway for evaluating agent tool calls, routing sensitive actions for human approval and maintaining a tamper-evident audit trail. |
+| [**NagriVanta**](https://github.com/naitik2043/NagriVanta) | Civic technology | An AI-assisted civic reporting and case-management pilot for residents and municipal teams. |
+| [**LeetMetric**](https://github.com/naitik2043/leetmetric) | Developer productivity | A DSA practice workspace combining coding-profile analytics, roadmaps, mistake journaling and spaced-repetition revision. |
+| [**MannKiDhun**](https://github.com/naitik2043/MannKiDhun) | Applied AI | A mood-aware music discovery experience with catalogue-backed recommendations and community playlists. |
+| [**Paste Vault**](https://github.com/naitik2043/Paste-App) | Developer tools | A private-by-default workspace for code snippets, DSA solutions, technical notes and revision history. |
+| [**EventEase**](https://github.com/naitik2043/EventEase) | Backend engineering | An event-management REST API covering transactional seat booking, FIFO waitlists, QR tickets and check-ins. |
+| [**Tintoryx**](https://github.com/naitik2043/Tintoryx) | Computer vision | An image-colorization project combining pretrained DDColor inference with U-Net and conditional-GAN experiments. |
 
-*Competitive-programming figures reflect the profile and resume information recorded for this portfolio; platform statistics may change over time.*
+Explore the live portfolio for the broader project collection, additional context and available demos.
 
----
+## Engineering highlights
 
-## Certifications & Learning
+- **Interactive 3D experience:** React Three Fiber, Three.js and Drei power selected 3D scenes and visual elements.
+- **Motion and interaction:** GSAP and the GSAP React integration support animation and interface transitions.
+- **Responsive presentation:** Layouts and navigation are designed to work across desktop and mobile viewports.
+- **Project discovery:** Featured work is presented separately from additional projects, with category-based filtering.
+- **Theme preference:** Light and dark themes respect the saved preference and system color preference.
+- **Progressive loading:** The contact scene is lazy-loaded and initialized near the viewport to avoid loading the full 3D experience immediately.
+- **Contact workflow:** EmailJS handles contact-form submissions, with loading and success/error feedback.
+- **Accessibility details:** Semantic sections, labelled form controls, alternative text and keyboard-visible focus styles are used throughout the interface.
 
-The portfolio includes **18 credentials, awards, and participation records**, with issuer information, dates, supporting documents, and verification links where available.
+## Technology stack
 
-Certificate files are maintained in [public/certificates](public/certificates).
+| Layer | Technologies |
+| --- | --- |
+| UI | React 19, JavaScript, HTML5, CSS3 |
+| Build tooling | Vite 7, npm |
+| Styling | Tailwind CSS 4, custom CSS |
+| 3D & graphics | Three.js, React Three Fiber, @react-three/drei, @react-three/postprocessing |
+| Animation | GSAP, @gsap/react |
+| Interaction & feedback | react-responsive, react-hot-toast, react-countup |
+| Contact integration | @emailjs/browser |
+| Code quality | ESLint 9, eslint-plugin-react-hooks, eslint-plugin-react-refresh |
+| Deployment | Vercel |
 
----
+## Repository structure
 
-## Portfolio Highlights
+```text
+naitik-portfolio/
+├── public/
+│   ├── certificates/       # Public certificate and credential documents
+│   ├── images/             # Static images, icons and visual assets
+│   └── models/             # 3D model assets
+├── previews/
+│   └── home.png            # README portfolio screenshot
+├── src/
+│   ├── components/         # Reusable UI and 3D components
+│   │   └── Models/         # Three.js / React Three Fiber experiences
+│   ├── constants/          # Navigation, projects, skills and profile data
+│   ├── sections/           # Hero, projects, about, education and contact
+│   ├── App.jsx             # Main page composition
+│   ├── index.css           # Global styles and design system
+│   └── main.jsx            # React application entry point
+├── index.html              # Document metadata and theme initialization
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── eslint.config.js
+```
 
-- Responsive sections for projects, skills, education, achievements, and certifications.
-- Light and dark themes with a saved user preference.
-- Direct access to live demos, source repositories, coding profiles, and certificates.
-- Contact form integrated with EmailJS.
-- Animated interactions and visual elements to make the portfolio engaging and easy to explore.
-
----
-
-## Built With
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=20232A" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat&logo=greensock&logoColor=white" alt="GSAP">
-  <img src="https://img.shields.io/badge/React_Three_Fiber-000000?style=flat&logo=threedotjs&logoColor=white" alt="React Three Fiber">
-  <img src="https://img.shields.io/badge/EmailJS-165EAA?style=flat&logo=minutemailer&logoColor=white" alt="EmailJS">
-</p>
-
----
-
-## Run Locally
+## Run locally
 
 ### Prerequisites
 
-- Node.js
-- npm
+- **Node.js** — use a current LTS release compatible with the installed Vite version.
+- **npm** — included with Node.js.
 
-### Setup
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/naitik2043/naitik-portfolio.git
 cd naitik-portfolio
+```
+
+### 2. Install dependencies
+
+```bash
 npm install
+```
+
+### 3. Configure the contact form
+
+The contact form uses EmailJS. Create a local `.env` file in the project root and provide the public browser-side configuration:
+
+```env
+VITE_APP_EMAILJS_SERVICE_ID=your_emailjs_service_id
+VITE_APP_EMAILJS_TEMPLATE_ID=your_emailjs_template_id
+VITE_APP_EMAILJS_PUBLIC_KEY=your_emailjs_public_key
+```
+
+Use your own EmailJS service, template and public key. Vite exposes variables prefixed with `VITE_` to client-side code, so **never put private credentials, server secrets or EmailJS private keys in these variables**. Keep local environment files out of version control.
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-Vite will print the local development URL in the terminal.
+Open the local URL printed by Vite in your terminal.
 
-### Production Build
+### 5. Create and preview a production build
 
 ```bash
 npm run build
 npm run preview
 ```
 
----
+### 6. Run lint checks
 
-## Contact
+```bash
+npm run lint
+```
 
-I'm always interested in connecting with developers, collaborating on meaningful projects, and exploring internship opportunities.
+## Environment variables
 
-- **Portfolio:** [naitikgupta.vercel.app](https://naitikgupta.vercel.app/)
-- **GitHub:** [@naitik2043](https://github.com/naitik2043)
-- **LinkedIn:** [Naitik Gupta](https://www.linkedin.com/in/naitik2043/)
-- **Codolio:** [Naitik Gupta](https://codolio.com/profile/Naitik_Gupta)
+| Variable | Purpose |
+| --- | --- |
+| `VITE_APP_EMAILJS_SERVICE_ID` | EmailJS service identifier used by the contact form. |
+| `VITE_APP_EMAILJS_TEMPLATE_ID` | EmailJS email template identifier. |
+| `VITE_APP_EMAILJS_PUBLIC_KEY` | EmailJS public key used by the browser SDK. |
+
+The application can be explored without configuring a working contact service, but sending messages requires valid EmailJS settings.
+
+## Selected milestones
+
+- **CodeX 3.0 Hack Arena — PS-5 Winner:** First place for the AI Agent Governance and Human Accountability Operating System problem statement.
+- **LeetCode:** Peak contest rating of **1,740**.
+- **CodeChef:** **2-Star**, with a peak rating of **1,461**.
+- **Problem solving:** 901 questions solved and 53 contests attended, as currently reflected on my Codolio profile.
+
+Competitive-programming totals and ratings are profile snapshots and may change. See the linked platforms for current statistics.
+
+## Find me online
+
+| Platform | Profile |
+| --- | --- |
+| Portfolio | [naitikgupta.vercel.app](https://naitikgupta.vercel.app) |
+| GitHub | [github.com/naitik2043](https://github.com/naitik2043) |
+| LinkedIn | [linkedin.com/in/naitik2043](https://www.linkedin.com/in/naitik2043/) |
+| Codolio | [Codolio profile](https://codolio.com/profile/Naitik_Gupta) |
+| LeetCode | [LeetCode profile](https://leetcode.com/u/Naitik_Gupta/) |
+| CodeChef | [CodeChef profile](https://www.codechef.com/users/naitik_gupta) |
+| Codeforces | [Codeforces profile](https://codeforces.com/profile/Naitik_Gupta) |
 
 ---
 
 <div align="center">
 
-**Thanks for visiting!**
+### Thanks for stopping by.
 
-If something here interests you, explore the projects, check out the code, or connect with me.
+I enjoy building useful things, learning from real engineering problems and collaborating with people who care about the details.
 
-<sub>Designed and developed by Naitik Gupta.</sub>
+**Designed and built by Naitik Gupta.**
 
 </div>
