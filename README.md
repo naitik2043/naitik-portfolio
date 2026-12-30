@@ -60,17 +60,17 @@ This repository contains the source code for my personal developer portfolio. It
 | **Technical skills** | An organized view of programming languages, frontend, backend, databases, AI/ML and engineering foundations. |
 | **Education** | B.Tech in Computer Science and Engineering at KIET Deemed to be University (2024–2028), currently listed CGPA 8.27/10. |
 | **Achievements** | Hackathon recognition and competitive-programming milestones. |
-| **Certifications** | Credential details, issuer information, dates, certificate documents and verification links where available. |
+| **Certifications** | Professional certifications with issuer, award date, credential ID and official verification links. |
 | **Contact** | A contact form powered by EmailJS, plus direct professional links. |
 
 
 ### Latest credentials — December 31, 2026
 
-- **HackerRank — SQL (Advanced):** Passed the advanced SQL skill certification test.
-- **HackerRank — Software Engineer:** Passed the Software Engineer role certification test.
-- **HackerRank — Software Engineer Intern:** Passed the Software Engineer Intern role certification test.
+- **HackerRank — SQL (Advanced):** Passed the advanced SQL skill certification test. [Verify credential](https://www.hackerrank.com/certificates/829107930FA0) · ID: `829107930FA0`
+- **HackerRank — Software Engineer:** Passed the Software Engineer role certification test. [Verify credential](https://www.hackerrank.com/certificates/DC2A05074268) · ID: `DC2A05074268`
+- **HackerRank — Software Engineer Intern:** Passed the Software Engineer Intern role certification test. [Verify credential](https://www.hackerrank.com/certificates/EEEF8AF4C701) · ID: `EEEF8AF4C701`
 
-The certificate documents are available in the portfolio's Certifications section and in [public/certificates](public/certificates).
+Each portfolio card links directly to its official HackerRank credential page, so visitors can verify the certification with the issuer.
 
 ## Selected work
 
