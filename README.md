@@ -63,6 +63,15 @@ This repository contains the source code for my personal developer portfolio. It
 | **Certifications** | Credential details, issuer information, dates, certificate documents and verification links where available. |
 | **Contact** | A contact form powered by EmailJS, plus direct professional links. |
 
+
+### Latest credentials — December 31, 2026
+
+- **HackerRank — SQL (Advanced):** Passed the advanced SQL skill certification test.
+- **HackerRank — Software Engineer:** Passed the Software Engineer role certification test.
+- **HackerRank — Software Engineer Intern:** Passed the Software Engineer Intern role certification test.
+
+The certificate documents are available in the portfolio's Certifications section and in [public/certificates](public/certificates).
+
 ## Selected work
 
 A few projects represented in the portfolio:
