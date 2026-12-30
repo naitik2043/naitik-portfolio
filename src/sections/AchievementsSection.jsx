@@ -72,16 +72,18 @@ const AchievementsSection = () => {
                   </p>
                 )}
                 <div className="flex flex-wrap gap-x-5 gap-y-2 mt-5">
-                  <a
-                    className="text-sky-200 underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-200"
-                    href={certification.file}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`View ${certification.name} certificate document in a new tab`}
-                  >
-                    View certificate
-                  </a>
-                  {certification.verificationUrl && (
+                  {(certification.file || certification.verificationUrl) && (
+                    <a
+                      className="text-sky-200 underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-200"
+                      href={certification.file || certification.verificationUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${certification.name} credential in a new tab`}
+                    >
+                      {certification.file ? "View certificate" : "Verify on HackerRank"}
+                    </a>
+                  )}
+                  {certification.file && certification.verificationUrl && (
                     <a
                       className="text-sky-200 underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-200"
                       href={certification.verificationUrl}
