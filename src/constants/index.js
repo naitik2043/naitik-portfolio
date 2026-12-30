@@ -337,7 +337,8 @@ const certifications = [
     date: "December 31, 2026",
     type: "Advanced skill certification",
     detail: "Passed the HackerRank SQL (Advanced) skill certification test.",
-    file: "/certificates/hackerrank-sql-advanced.pdf",
+    credentialId: "829107930FA0",
+    verificationUrl: "https://www.hackerrank.com/certificates/829107930FA0",
   },
   {
     name: "Software Engineer Role Certification",
@@ -345,7 +346,8 @@ const certifications = [
     date: "December 31, 2026",
     type: "Role certification",
     detail: "Passed the HackerRank Software Engineer role certification test.",
-    file: "/certificates/hackerrank-software-engineer.pdf",
+    credentialId: "DC2A05074268",
+    verificationUrl: "https://www.hackerrank.com/certificates/DC2A05074268",
   },
   {
     name: "Software Engineer Intern Role Certification",
@@ -353,7 +355,8 @@ const certifications = [
     date: "December 31, 2026",
     type: "Role certification",
     detail: "Passed the HackerRank Software Engineer Intern role certification test.",
-    file: "/certificates/hackerrank-software-engineer-intern.pdf",
+    credentialId: "EEEF8AF4C701",
+    verificationUrl: "https://www.hackerrank.com/certificates/EEEF8AF4C701",
   },
   {
     name: "CodeX 3.0 Hack Arena — PS-5 Winner",
