@@ -332,6 +332,30 @@ const achievements = [
 
 const certifications = [
   {
+    name: "SQL (Advanced) Skill Certification",
+    issuer: "HackerRank",
+    date: "December 31, 2026",
+    type: "Advanced skill certification",
+    detail: "Passed the HackerRank SQL (Advanced) skill certification test.",
+    file: "/certificates/hackerrank-sql-advanced.pdf",
+  },
+  {
+    name: "Software Engineer Role Certification",
+    issuer: "HackerRank",
+    date: "December 31, 2026",
+    type: "Role certification",
+    detail: "Passed the HackerRank Software Engineer role certification test.",
+    file: "/certificates/hackerrank-software-engineer.pdf",
+  },
+  {
+    name: "Software Engineer Intern Role Certification",
+    issuer: "HackerRank",
+    date: "December 31, 2026",
+    type: "Role certification",
+    detail: "Passed the HackerRank Software Engineer Intern role certification test.",
+    file: "/certificates/hackerrank-software-engineer-intern.pdf",
+  },
+  {
     name: "CodeX 3.0 Hack Arena — PS-5 Winner",
     issuer: "Hack Arena at CodeX 3.0 · PIET, Haryana",
     date: "October 25, 2026",
