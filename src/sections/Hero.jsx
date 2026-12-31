@@ -15,7 +15,7 @@ const Hero = () => {
           <div className="hero-copy-inner">
             <p className="hero-kicker">
               <span className="hero-kicker-mark" aria-hidden="true" />
-              Portfolio <span aria-hidden="true">/</span> 2026
+              Portfolio <span aria-hidden="true">/</span> 2027
             </p>
 
             <h1 id="hero-title">
