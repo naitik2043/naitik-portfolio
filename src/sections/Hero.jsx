@@ -27,7 +27,7 @@ const Hero = () => {
             </p>
 
             <p className="hero-description">
-              Computer Science and Engineering student at KIET, working across
+              Computer Science student at KIET, working across
               full-stack development, AI-agent governance, and applied machine
               learning.
             </p>
@@ -54,7 +54,7 @@ const Hero = () => {
             </ul>
 
             <p className="hero-education">
-              B.Tech CSE <span aria-hidden="true">·</span> KIET Deemed to be
+              B.Tech CS <span aria-hidden="true">·</span> KIET Deemed to be
               University <span aria-hidden="true">·</span> 2024–2028
               <span aria-hidden="true">·</span> CGPA 8.27/10
             </p>
