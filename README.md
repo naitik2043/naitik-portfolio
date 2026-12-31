@@ -66,9 +66,9 @@ This repository contains the source code for my personal developer portfolio. It
 
 ### Latest credentials — December 31, 2026
 
-- **HackerRank — SQL (Advanced):** Passed the advanced SQL skill certification test. [Verify credential](https://www.hackerrank.com/certificates/829107930FA0) · ID: `829107930FA0`
 - **HackerRank — Software Engineer:** Passed the Software Engineer role certification test. [Verify credential](https://www.hackerrank.com/certificates/DC2A05074268) · ID: `DC2A05074268`
 - **HackerRank — Software Engineer Intern:** Passed the Software Engineer Intern role certification test. [Verify credential](https://www.hackerrank.com/certificates/EEEF8AF4C701) · ID: `EEEF8AF4C701`
+- **HackerRank — SQL (Advanced):** Passed the advanced SQL skill certification test. [Verify credential](https://www.hackerrank.com/certificates/829107930FA0) · ID: `829107930FA0`
 
 Each portfolio card links directly to its official HackerRank credential page, so visitors can verify the certification with the issuer.
 
