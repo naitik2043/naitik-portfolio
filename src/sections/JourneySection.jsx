@@ -12,7 +12,7 @@ const JourneySection = () => {
         <TitleHeader
           id="education-title"
           title="Education"
-          sub="Academic background and relevant coursework"
+          sub="Academic background and core computer science coursework"
         />
 
         <article className="mt-12 rounded-2xl border border-white/10 bg-white/5 p-6 md:p-10">
@@ -31,7 +31,7 @@ const JourneySection = () => {
             </p>
           </div>
 
-          <h4 className="text-lg font-semibold mt-8">Relevant Coursework</h4>
+          <h4 className="text-lg font-semibold mt-8">Core Computer Science Coursework</h4>
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4">
             {education.coursework.map((course) => (
               <li
