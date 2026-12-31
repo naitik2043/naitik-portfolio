@@ -29,10 +29,11 @@ const FeatureCards = () => {
         </p>
         <p>
           I received the CodeX 3.0 Best Innovators Award for an AI-agent
-          governance and human-accountability solution. My Codolio profile
-          currently lists 901 questions solved and 53 contests attended; my
-          peak LeetCode contest rating is 1740. I’m open to software engineering
-          and data science internship opportunities.
+          governance and human-accountability solution. My 2026 coding recap
+          records 915+ problems solved across platforms. My Codolio profile
+          lists 53 contests attended, and my peak LeetCode contest rating is
+          1740. I’m open to software engineering and data science internship
+          opportunities.
         </p>
       </div>
 

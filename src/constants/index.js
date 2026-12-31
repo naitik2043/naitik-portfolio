@@ -8,7 +8,7 @@ const navLinks = [
 ];
 
 const counterItems = [
-  { value: "901", suffix: "", label: "Questions solved · Codolio" },
+  { value: "915", suffix: "+", label: "Problems solved across platforms" },
   { value: "53", suffix: "", label: "Contests attended · Codolio" },
   { value: "1740", suffix: "", label: "Peak LeetCode contest rating" },
   { value: "8.27", suffix: "/10", label: "B.Tech CSE CGPA" },
@@ -312,17 +312,21 @@ const achievements = [
       "Secured first place in PS-5: Build an AI Agent Governance and Human Accountability Operating System, as documented on the certificate of achievement.",
   },
   {
-    title: "901 Questions Solved",
+    title: "915+ Problems Solved",
     detail:
-      "Current total displayed on the Codolio coding profile across linked problem-solving platforms.",
+      "Problems solved across coding platforms, based on the 2026 coding recap.",
   },
   {
-    title: "LeetCode Peak Contest Rating: 1740",
+    title: "LeetCode Knight · Peak Rating 1740",
     detail: "Peak contest rating listed in the submitted resumes.",
   },
   {
     title: "CodeChef 2-Star",
     detail: "Peak rating: 1461.",
+  },
+  {
+    title: "Codeforces Peak Rating: 1020",
+    detail: "Peak rating listed on the Codeforces profile.",
   },
   {
     title: "53 Coding Contests",

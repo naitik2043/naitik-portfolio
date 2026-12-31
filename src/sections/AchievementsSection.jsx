@@ -71,6 +71,12 @@ const AchievementsSection = () => {
                     {certification.detail}
                   </p>
                 )}
+                {certification.credentialId && (
+                  <p className="text-white/60 text-sm mt-3">
+                    <span className="font-medium text-white/80">Credential ID:</span>{" "}
+                    <code className="font-mono">{certification.credentialId}</code>
+                  </p>
+                )}
                 <div className="flex flex-wrap gap-x-5 gap-y-2 mt-5">
                   {(certification.file || certification.verificationUrl) && (
                     <a
