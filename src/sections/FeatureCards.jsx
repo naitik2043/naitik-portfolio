@@ -15,7 +15,7 @@ const FeatureCards = () => {
           About Me
         </h2>
         <p className="text-gray-400 mt-3 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
-          Computer Science and Engineering student at KIET Deemed to be University · 2024–2028 · CGPA 8.27/10
+          Computer Science (CS) student at KIET Deemed to be University · 2024–2028 · CGPA 8.27/10
         </p>
       </header>
 

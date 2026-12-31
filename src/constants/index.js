@@ -11,7 +11,7 @@ const counterItems = [
   { value: "915", suffix: "+", label: "Problems solved across platforms" },
   { value: "53", suffix: "", label: "Contests attended · Codolio" },
   { value: "1740", suffix: "", label: "Peak LeetCode contest rating" },
-  { value: "8.27", suffix: "/10", label: "B.Tech CSE CGPA" },
+  { value: "8.27", suffix: "/10", label: "B.Tech CS CGPA" },
 ];
 
 const abilities = [
@@ -192,7 +192,7 @@ const projects = [
 ];
 
 const education = {
-  degree: "Bachelor of Technology in Computer Science and Engineering",
+  degree: "Bachelor of Technology in Computer Science (CS)",
   institution: "KIET Deemed to be University",
   location: "Ghaziabad",
   period: "2024–2028",
@@ -336,15 +336,6 @@ const achievements = [
 
 const certifications = [
   {
-    name: "SQL (Advanced) Skill Certification",
-    issuer: "HackerRank",
-    date: "December 31, 2026",
-    type: "Advanced skill certification",
-    detail: "Passed the HackerRank SQL (Advanced) skill certification test.",
-    credentialId: "829107930FA0",
-    verificationUrl: "https://www.hackerrank.com/certificates/829107930FA0",
-  },
-  {
     name: "Software Engineer Role Certification",
     issuer: "HackerRank",
     date: "December 31, 2026",
@@ -363,6 +354,15 @@ const certifications = [
     verificationUrl: "https://www.hackerrank.com/certificates/EEEF8AF4C701",
   },
   {
+    name: "SQL (Advanced) Skill Certification",
+    issuer: "HackerRank",
+    date: "December 31, 2026",
+    type: "Advanced skill certification",
+    detail: "Passed the HackerRank SQL (Advanced) skill certification test.",
+    credentialId: "829107930FA0",
+    verificationUrl: "https://www.hackerrank.com/certificates/829107930FA0",
+  },
+  {
     name: "CodeX 3.0 Hack Arena — PS-5 Winner",
     issuer: "Hack Arena at CodeX 3.0 · PIET, Haryana",
     date: "October 25, 2026",
@@ -370,13 +370,6 @@ const certifications = [
     detail:
       "Awarded for PS-5: Build an AI Agent Governance and Human Accountability Operating System.",
     file: "/certificates/codex-3-hack-arena-ps5-winner.pdf",
-  },
-  {
-    name: "AWS Certified Cloud Practitioner (CLF-C02)",
-    issuer: "Amazon Web Services",
-    date: "May 3, 2026 · valid through May 3, 2029",
-    type: "Professional certification",
-    file: "/certificates/aws-certified-cloud-practitioner.pdf",
   },
   {
     name: "Pega National Internship Program",
@@ -388,6 +381,13 @@ const certifications = [
     file: "/certificates/pega-national-internship-program.pdf",
   },
   {
+    name: "MongoDB Python Developer Path",
+    issuer: "MongoDB, Inc.",
+    date: "August 10, 2026",
+    type: "Learning path proof of completion",
+    file: "/certificates/mongodb-python-developer-path.pdf",
+  },
+  {
     name: "AI & Data Science Internship",
     issuer: "InternPe",
     date: "July 13–August 9, 2026",
@@ -397,13 +397,6 @@ const certifications = [
     file: "/certificates/internpe-ai-data-science-internship.png",
   },
   {
-    name: "MongoDB Python Developer Path",
-    issuer: "MongoDB, Inc.",
-    date: "August 10, 2026",
-    type: "Learning path proof of completion",
-    file: "/certificates/mongodb-python-developer-path.pdf",
-  },
-  {
     name: "The Ultimate Job Ready Data Science Course",
     issuer: "CodeWithHarry",
     date: "July 16, 2026",
@@ -411,11 +404,11 @@ const certifications = [
     file: "/certificates/ultimate-job-ready-data-science-course.pdf",
   },
   {
-    name: "Digital Application Fundamentals (STEM)",
-    issuer: "IT-ITeS Sector Skills Council, Nasscom",
-    date: "February 22, 2026",
-    type: "Certificate of participation",
-    file: "/certificates/digital-application-fundamentals-stem.pdf",
+    name: "AWS Certified Cloud Practitioner (CLF-C02)",
+    issuer: "Amazon Web Services",
+    date: "May 3, 2026 · valid through May 3, 2029",
+    type: "Professional certification",
+    file: "/certificates/aws-certified-cloud-practitioner.pdf",
   },
   {
     name: "Networking Essentials",
@@ -423,44 +416,6 @@ const certifications = [
     date: "April 17, 2026",
     type: "Course completion certificate",
     file: "/certificates/cisco-networking-essentials.pdf",
-  },
-  {
-    name: "Database Programming with SQL",
-    issuer: "Oracle Academy",
-    date: "November 28, 2025",
-    type: "Course completion certificate",
-    file: "/certificates/oracle-academy-database-programming-with-sql.pdf",
-  },
-  {
-    name: "Introduction to Entity Relationship (ER) Modeling",
-    issuer: "Infosys Springboard",
-    date: "Completed September 16, 2025 · issued September 22, 2025",
-    type: "Course completion certificate",
-    file: "/certificates/entity-relationship-modeling.pdf",
-  },
-  {
-    name: "SQL (Basic) Skill Certification",
-    issuer: "HackerRank",
-    date: "September 12, 2025",
-    type: "Skill certification",
-    file: "/certificates/hackerrank-sql-basic.pdf",
-  },
-  {
-    name: "Red Hat Training: Getting Started with Linux Fundamentals (RH104)",
-    issuer: "Red Hat Academy",
-    date: "November 13, 2025",
-    type: "Course attendance · 16 credit hours",
-    file: "/certificates/red-hat-linux-fundamentals-attendance.pdf",
-    verificationUrl:
-      "https://www.credly.com/badges/69804060-cc8c-472e-a1a3-532a1341e1bc",
-  },
-  {
-    name: "Pearson MePro Level 8 Advanced",
-    issuer: "Pearson MePro",
-    date: "December 11, 2024",
-    type: "English proficiency credential",
-    file: "/certificates/pearson-mepro-level-8.pdf",
-    verificationUrl: "https://www.credly.com/go/X1kXHOPh",
   },
   {
     name: "Dart Programming Training: Beginner Level",
@@ -482,6 +437,51 @@ const certifications = [
     date: "Completed April 7, 2026 · issued April 14, 2026",
     type: "Course completion certificate",
     file: "/certificates/real-world-projects-with-flutter.pdf",
+  },
+  {
+    name: "Digital Application Fundamentals (STEM)",
+    issuer: "IT-ITeS Sector Skills Council, Nasscom",
+    date: "February 22, 2026",
+    type: "Certificate of participation",
+    file: "/certificates/digital-application-fundamentals-stem.pdf",
+  },
+  {
+    name: "Database Programming with SQL",
+    issuer: "Oracle Academy",
+    date: "November 28, 2025",
+    type: "Course completion certificate",
+    file: "/certificates/oracle-academy-database-programming-with-sql.pdf",
+  },
+  {
+    name: "Red Hat Training: Getting Started with Linux Fundamentals (RH104)",
+    issuer: "Red Hat Academy",
+    date: "November 13, 2025",
+    type: "Course attendance · 16 credit hours",
+    file: "/certificates/red-hat-linux-fundamentals-attendance.pdf",
+    verificationUrl:
+      "https://www.credly.com/badges/69804060-cc8c-472e-a1a3-532a1341e1bc",
+  },
+  {
+    name: "Introduction to Entity Relationship (ER) Modeling",
+    issuer: "Infosys Springboard",
+    date: "Completed September 16, 2025 · issued September 22, 2025",
+    type: "Course completion certificate",
+    file: "/certificates/entity-relationship-modeling.pdf",
+  },
+  {
+    name: "SQL (Basic) Skill Certification",
+    issuer: "HackerRank",
+    date: "September 12, 2025",
+    type: "Skill certification",
+    file: "/certificates/hackerrank-sql-basic.pdf",
+  },
+  {
+    name: "Pearson MePro Level 8 Advanced",
+    issuer: "Pearson MePro",
+    date: "December 11, 2024",
+    type: "English proficiency credential",
+    file: "/certificates/pearson-mepro-level-8.pdf",
+    verificationUrl: "https://www.credly.com/go/X1kXHOPh",
   },
   {
     name: "InnoTech’26 Department-Level Participation",
